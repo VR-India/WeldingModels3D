@@ -1,9 +1,9 @@
 const cacheName = "inu-PrintReadingModels-0.1.0";
 const contentToCache = [
-    "Build/PR-11-U-Groove.loader.js",
-    "Build/PR-11-U-Groove.framework.js.br",
-    "Build/PR-11-U-Groove.data.br",
-    "Build/PR-11-U-Groove.wasm.br",
+    "Build/PR-23-Surfacing-Weld-2.loader.js",
+    "Build/PR-23-Surfacing-Weld-2.framework.js",
+    "Build/PR-23-Surfacing-Weld-2.data",
+    "Build/PR-23-Surfacing-Weld-2.wasm",
     "TemplateData/style.css"
 
 ];
